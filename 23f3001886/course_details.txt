@@ -1,0 +1,4 @@
+course Code: CS1001
+Course Name: Python Programming
+Term: Jan–Apr 2026
+Credits: 4
